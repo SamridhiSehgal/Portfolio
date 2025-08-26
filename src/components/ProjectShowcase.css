@@ -1,0 +1,79 @@
+/* Project image styling for RentEase card */
+.project-image {
+  width: 160px;
+  height: 160px;
+  object-fit: contain;
+  border-radius: 16px;
+  margin-bottom: 1.2rem;
+  box-shadow: 0 4px 18px #ffd70033;
+  background: #fff;
+}
+.project-showcase {
+  padding: 4rem 1rem 2rem 1rem;
+  background: linear-gradient(120deg, #232526 0%, #414345 100%);
+  min-height: 60vh;
+  text-align: center;
+}
+
+.project-title {
+  color: #ffd700;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.project-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.project-card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid #ffd70044;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px #000a;
+  padding: 2rem 1.5rem;
+  width: 300px;
+  color: #fff;
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.project-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 8px 32px #ffd70055;
+  border-color: #ffd700;
+}
+
+.project-card h3 {
+  color: #ffd700;
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.project-card p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  color: #eee;
+}
+
+.project-link {
+  color: #232526;
+  background: #ffd700;
+  padding: 0.5rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+}
+
+.project-link:hover {
+  background: #fff;
+  color: #232526;
+}

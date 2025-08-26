@@ -10,8 +10,8 @@ const HeroImg = () => {
         <img className="into-img" src={IntroImg} alt="IntroImg" />
       </div>
       <div className="content">
-        <p>HI, I'M A FREELANCER.</p>
-        <h1>React Developer.</h1>
+        <p>HI, I AM SAMRIDHI SEHGAL,AN ASPIRING SOFTWARE-ENGINEER.</p>
+  <h1>MERN Stack Developer.</h1>
         <div>
           <Link to="/project" className="btn">
             Projects
